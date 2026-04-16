@@ -1,0 +1,16 @@
+{
+  "name": "DijsktraAlgorithm",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "DijkstraScripts": {
+        "$path": "src/DijkstraScripts"
+      }
+    },
+
+     "ServerScriptService": {
+        "$path": "src/ServerScriptService"
+    }
+  }
+}
